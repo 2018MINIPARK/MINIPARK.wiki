@@ -1,3 +1,3 @@
 Welcome to the MINIPARK wiki!
 
-*[[DB 환경설정]]
+* [[DB 환경설정]]
