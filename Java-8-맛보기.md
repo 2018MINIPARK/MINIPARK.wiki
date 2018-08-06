@@ -91,8 +91,8 @@ public class Ex2 {
 		return "red".equals(apple.getColor());
 	}
 	
-    //함수형 인터페이스(하나의 추상 메서드)
-    @FunctionalInterface
+        //함수형 인터페이스(하나의 추상 메서드)
+        @FunctionalInterface
 	public interface Predicate<T> {
 		boolean test(T t);
 	}
