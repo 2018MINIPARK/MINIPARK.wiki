@@ -1,3 +1,4 @@
+```java
 package com.interpark.batch.ipp.util;
 
 import java.io.File;
@@ -71,3 +72,4 @@ public class SFtpUtil {
         }
     }
 }
+```
